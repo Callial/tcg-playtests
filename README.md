@@ -6,7 +6,7 @@ Versioned playtest downloads for the Chaotic Collection. Install the matching Co
 
 | Mod | Alpha | Beta | Stable |
 | --- | --- | --- | --- |
-| Chaotic Core API | [0.8.0 direct ZIP](https://github.com/Callial/tcg-playtests/releases/download/chaotic-core-api-v0.8.0-alpha/ChaoticCoreApi-0.8.0-alpha.zip) · Nexus unavailable | — | — |
+| Chaotic Core API | [0.9.0 direct ZIP](https://github.com/Callial/tcg-playtests/releases/download/chaotic-core-api-v0.9.0-alpha/ChaoticCoreApi-0.9.0-alpha.zip) · Nexus unavailable | — | — |
 | Chaotic Core Patches | [5.0.1 direct ZIP](https://github.com/Callial/tcg-playtests/releases/download/chaotic-core-patches-v5.0.1-alpha/ChaoticCorePatches-5.0.1-alpha.zip) · Nexus unavailable | — | — |
 | Chaotic Fair Shop Reviews | [0.1.0 direct ZIP](https://github.com/Callial/tcg-playtests/releases/download/chaotic-fair-shop-reviews-v0.1.0-alpha/ChaoticFairShopReviews-0.1.0-alpha.zip) · Nexus unavailable | — | — |
 | Chaotic Shop Pricing | [0.1.1 direct ZIP](https://github.com/Callial/tcg-playtests/releases/download/chaotic-shop-pricing-v0.1.1-alpha/ChaoticShopPricing-0.1.1-alpha.zip) · Nexus unavailable | — | — |
@@ -18,8 +18,8 @@ Versioned playtest downloads for the Chaotic Collection. Install the matching Co
 | Chaotic Weekly Shopping List | [0.4.0 direct ZIP](https://github.com/Callial/tcg-playtests/releases/download/chaotic-weekly-shopping-list-v0.4.0-alpha/ChaoticWeeklyShoppingList-0.4.0-alpha.zip) · Nexus unavailable | — | — |
 | Chaotic Card Grading Rebalanced | [0.3.0 direct ZIP](https://github.com/Callial/tcg-playtests/releases/download/chaotic-card-grading-rebalanced-v0.3.0-alpha/ChaoticCardGradingRebalanced-0.3.0-alpha.zip) · Nexus unavailable | — | — |
 | Chaotic Co-op Messages | [2.0.4 direct ZIP](https://github.com/Callial/tcg-playtests/releases/download/coop-messages-v2.0.4-alpha/CoopMessages-2.0.4-alpha.zip) · Nexus unavailable | — | — |
-| Chaotic Shop Drones | [0.61.2 direct ZIP](https://github.com/Callial/tcg-playtests/releases/download/shop-drones-v0.61.2-alpha/ShopDrones-0.61.2-alpha.zip) · Nexus unavailable | — | — |
-| Chaotic Box Inspector | [0.1.0 direct ZIP](https://github.com/Callial/tcg-playtests/releases/download/chaotic-box-inspector-v0.1.0-alpha/ChaoticBoxInspector-0.1.0-alpha.zip) · Nexus unavailable | — | — |
+| Chaotic Shop Drones | [0.62.0 direct ZIP](https://github.com/Callial/tcg-playtests/releases/download/shop-drones-v0.62.0-alpha/ShopDrones-0.62.0-alpha.zip) · Nexus unavailable | — | — |
+| Chaotic Box Inspector | [0.2.0 direct ZIP](https://github.com/Callial/tcg-playtests/releases/download/chaotic-box-inspector-v0.2.0-alpha/ChaoticBoxInspector-0.2.0-alpha.zip) · Nexus unavailable | — | — |
 | Chaotic MyCurio Balance | [0.1.0 direct ZIP](https://github.com/Callial/tcg-playtests/releases/download/chaotic-mycurio-balance-v0.1.0-alpha/ChaoticMyCurioBalance-0.1.0-alpha.zip) · Nexus unavailable | — | — |
 
 A dash means that channel has no published build. Nexus links will be added when publication is confirmed. Beta and stable builds will be listed independently of the latest alpha.
