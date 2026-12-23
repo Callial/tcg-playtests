@@ -6,7 +6,7 @@ Versioned playtest downloads for the Chaotic Collection. Install the matching Co
 
 | Mod | Alpha | Beta | Stable |
 | --- | --- | --- | --- |
-| Chaotic Core API | [0.9.0 direct ZIP](https://github.com/Callial/tcg-playtests/releases/download/chaotic-core-api-v0.9.0-alpha/ChaoticCoreApi-0.9.0-alpha.zip) · Nexus unavailable | — | — |
+| Chaotic Core API | [0.10.0 direct ZIP](https://github.com/Callial/tcg-playtests/releases/download/chaotic-core-api-v0.10.0-alpha/ChaoticCoreApi-0.10.0-alpha.zip) · Nexus unavailable | — | — |
 | Chaotic Core Patches | [5.0.1 direct ZIP](https://github.com/Callial/tcg-playtests/releases/download/chaotic-core-patches-v5.0.1-alpha/ChaoticCorePatches-5.0.1-alpha.zip) · Nexus unavailable | — | — |
 | Chaotic Fair Shop Reviews | [0.1.0 direct ZIP](https://github.com/Callial/tcg-playtests/releases/download/chaotic-fair-shop-reviews-v0.1.0-alpha/ChaoticFairShopReviews-0.1.0-alpha.zip) · Nexus unavailable | — | — |
 | Chaotic Shop Pricing | [0.1.1 direct ZIP](https://github.com/Callial/tcg-playtests/releases/download/chaotic-shop-pricing-v0.1.1-alpha/ChaoticShopPricing-0.1.1-alpha.zip) · Nexus unavailable | — | — |
